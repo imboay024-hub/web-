@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Физика — 9 сынып</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background-image: url(space.jpg);
+            background-size: cover;
+            background-position: center;
+            scroll-behavior: smooth; 
+        }
+
+        /* 🔹 ЖОҒАРҒЫ ЖОЛАҚ */
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #32CD32;
+            color: white;
+            padding: 10px 40px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+        }
+
+        .topbar-left, .topbar-center, .topbar-right {
+            flex: 1;
+        }
+
+        .topbar-center {
+            text-align: center;
+        }
+
+        .topbar-right {
+            text-align: right;
+        }
+
+        .topbar nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .topbar nav a:hover {
+            text-decoration: underline;
+        }
+
+        .login-btn {
+            background: white;
+            color: #32CD32;
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .topbar img {
+            height: 80px;
+            vertical-align: middle;
+        }
+
+        /* 🔹 НЕГІЗГІ БӨЛІМ */
+        .section {
+            background: rgba(255, 255, 255, 0.9);
+            width: 900px;
+            margin: 140px auto;
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* 🔹 ТІРКЕЛУ ФОРМАСЫ */
+        form input, form button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background: #32CD32;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #28a428;
+        }
+
+        /* 🔹 НҰСҚАУЛЫҚТАР ТІЗІМІ */
+        .guide-card {
+            background: #f5fff5;
+            border-left: 5px solid #32CD32;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 15px 0;
+            text-align: left;
+        }
+
+        .guide-card h3 {
+            color: #006600;
+            margin-bottom: 8px;
+        }
+
+        .guide-card p {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ✅ ЖОҒАРҒЫ ЖОЛАҚ -->
+    <div class="topbar">
+        <div class="topbar-left">
+            <img src="LogoAsselkhan.png" width="100" height="100">
+        </div>
+
+        <div class="topbar-center">
+            <h2 style="margin:0;">Study with Asselkhan</h2>
+            <p style="margin:4px 0; font-size:14px;">Физиканы Maker әдісімен тәжірибе арқылы үйрен!</p>
+            <nav>
+                <a href="#home">Басты бет</a>
+                <a href="#register">Тіркелу</a>
+                <a href="#guides">Нұсқаулықтар</a>
+                <a href="#parents">Ата-аналарға кеңес</a>
+                <a href="#contact">Байланыс</a>
+            </nav>
+        </div>
+
+        <div class="topbar-right">
+            <a href="#login" class="login-btn"</a>
+            <a href="https://yu.edu.kz" target="_blank">
+                <img src="Logo_yessenov_university.png" width="90" height="90">
+            </a>
+        </div>
+    </div>
+
+    <!-- ✅ БАСТЫ БЕТ -->
+    <div class="section" id="home">
+        <h1>Физика</h1>
+        <p><b>Study with Asselkhan</b> жобасы бойынша қысқаша ақпарат:</p>
+
+        <ul>
+            <li><b>Физиканы Maker әдісі арқылы үйрену:</b> қозғалыс, күш және Ньютон заңдары.</li>
+            <li><b>Maker тәсілімен тәжірибе:</b> серіппелі машиналар, домалайтын шарлар, катапульта жасау.</li>
+            <li><b>Энергия түрленуін</b> (потенциалдық → кинетикалық) оқушылар өз қолымен бақылайды.</li>
+        </ul>
+
+        <p><b>Мақсат:</b> физиканың негізгі заңдарын өмірмен байланыстыра түсіндіру және тәжірибе арқылы үйрену.</p>
+
+       <img src="maker.jpg" 
+     alt="Maker experiment" 
+     style="object-fit: contain; 
+            display: block; 
+            max-width: 100%; 
+            height: auto; 
+            margin: 10px auto; 
+            border-radius: 10px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+    </div>
+
+    <!-- ✅ ТІРКЕЛУ -->
+    <div class="section" id="register">
+        <h2>Оқушы ретінде тіркелу</h2>
+        <form>
+            <input type="text" placeholder="Атыңыз" required><br>
+            <input type="email" placeholder="Email" required><br>
+            <input type="password" placeholder="Құпиясөз" required><br>
+            <button type="submit">Тіркелу</button>
+        </form>
+    </div>
+
+    <!-- ✅ MAKER НҰСҚАУЛЫҚТАР -->
+    <div class="section" id="guides">
+        <h2>Maker әдісіндегі тәжірибелік нұсқаулықтар</h2>
+        <p>Төменде оқушыларға арналған қарапайым, бірақ қызықты Maker тапсырмаларының үлгілері берілген:</p>
+
+        <div class="guide-card">
+            <h3>🔹 1. Қозғалыс және инерция тәжірибесі</h3>
+            <p>Шарикті тегіс бетке қойып итер. Қозғалыс жылдамдығы мен инерцияны бақыла. 
+            Видеоға түсіріп нәтижесін талда.</p>
+        </div>
+
+        <div class="guide-card">
+            <h3>🔹 2. Ньютонның екінші заңы</h3>
+            <p>Әртүрлі массалы арбаларды серіппемен итер. Масса мен үдеудің байланысын байқа.</p>
+        </div>
+
+        <div class="guide-card">
+            <h3>🔹 3. Энергия түрленуі</h3>
+            <p>Кішкентай катапульта жасап, шарикті лақтыр. Биіктік пен арақашықтықтың айырмасын өлше.</p>
+        </div>
+    </div>
+
+    <!-- ✅ АТА-АНАЛАРҒА КЕҢЕС -->
+    <div class="section" id="parents">
+        <h2>Ата-аналарға кеңес</h2>
+        <p>Физиканы Maker әдісімен оқыту баланың зерттеушілік қабілетін арттырады.  
+        Үй жағдайында қарапайым тәжірибелер жасауға мүмкіндік беріңіз:</p>
+
+        <ul>
+            <li>Қарапайым машиналарды құрастыру;</li>
+            <li>Жарық пен көлеңке тәжірибелерін жасау;</li>
+            <li>Энергия түрленуін көрсету (мысалы, серіппе арқылы қозғалыс);</li>
+            <li>Балаңыздың сұрақтарына бірге жауап іздеңіз!</li>
+        </ul>
+    </div>
+
+    <!-- ✅ БАЙЛАНЫС -->
+    <div class="section" id="contact">
+        <h2>Байланыс</h2>
+        <p>📧 Email: studywithasselkhan@gmail.com</p>
+        <p>📞 Телефон: +7 (775) 782 98 65 </p>
+        <p>🌐 Инстаграм: <a href="#" target="_blank">@studywithasselkhan</a></p>
+    </div>
+
+</body>
+</html>
